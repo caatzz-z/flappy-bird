@@ -26,4 +26,5 @@ Try to get the highest score possible!
 
 **Credits**:
 Images: FreeCodeCamp
-Game concept: Inspired by the original Flappy Bird
+Game concept: Inspired by the original Flappy Bird <br>
+only works in PC
